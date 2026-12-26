@@ -103,6 +103,12 @@ h3 { font-size: 1.25rem; font-weight: 650; letter-spacing: .01em; }
 .steps li { display: flex; align-items: flex-start; gap: 19px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
 .step-number { flex: 0 0 37px; height: 37px; border: 1px solid #638b7b; color: var(--accent); border-radius: 50%; display: grid; place-items: center; font-size: .9rem; }
 kbd { font-family: inherit; font-size: .8em; border: 1px solid #61706d; border-radius: 3px; background: #263b3d; padding: 2px 6px; color: var(--ink); }
+.controls-guide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 1fr); gap: 26px; align-items: center; padding: 24px 30px; background: var(--panel); border: 1px solid var(--line); border-radius: 5px; }
+.controls-guide p { margin-top: 8px; color: var(--muted); font-size: .94rem; }
+.shortcut-list { margin: 0; display: grid; gap: 12px; }
+.shortcut-list div { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 12px; }
+.shortcut-list dt { white-space: nowrap; }
+.shortcut-list dd { margin: 0; color: var(--muted); font-size: .9rem; }
 .compatibility { grid-column: 1 / -1; background: var(--panel); border: 1px solid var(--line); border-radius: 5px; padding: 24px 30px; }
 .compatibility ul { padding-left: 1.2em; margin: 11px 0 0; }
 .download { display: grid; grid-template-columns: 1fr .83fr; align-items: center; gap: 60px; }
@@ -125,6 +131,7 @@ code { display: block; word-break: break-all; font-size: .78rem; margin: 9px 0; 
   .hero-picture img { max-height: none; }
   .section { padding-top: 54px; padding-bottom: 54px; }
   .install { grid-template-columns: 1fr; gap: 32px; }
+  .controls-guide { grid-template-columns: 1fr; }
   .download { gap: 35px; }
   .feature-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 25px 16px; }
 }
@@ -149,6 +156,7 @@ code { display: block; word-break: break-all; font-size: .78rem; margin: 9px 0; 
   .feature-grid svg { float: left; margin: 0 13px 0 0; }
   .feature-grid p { margin-top: 10px; }
   .compatibility { padding: 19px; }
+  .controls-guide { padding: 19px; gap: 19px; }
   .download { grid-template-columns: 1fr; gap: 24px; }
   .download-card { padding: 23px; }
   .footer { padding: 22px 18px 30px; }
@@ -157,4 +165,3 @@ code { display: block; word-break: break-all; font-size: .78rem; margin: 9px 0; 
   html { scroll-behavior: auto; }
   .button { transition: none; }
 }
-
