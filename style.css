@@ -147,3 +147,11 @@ footer{min-height:100px}
 }
 @media(forced-colors:active){.gallery input:checked+label,.cta{border:3px solid LinkText}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+
+.skies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4%;margin-top:48px}
+.skies article{display:flex;flex-direction:column}
+.skies p{color:#374f56;margin:8px 0 18px}
+.sky{margin:auto 0 0;gap:14px 6px}
+.sky label{flex:1;padding:7px 0;text-align:center;font-size:.92rem;white-space:nowrap}
+@media(max-width:850px){.skies{grid-template-columns:minmax(0,1fr);gap:32px}}
+@media(max-width:390px){.sky label{font-size:.79rem}}
