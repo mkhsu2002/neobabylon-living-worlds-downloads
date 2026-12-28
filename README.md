@@ -2,8 +2,8 @@
 
 NEO BABYLON ZERO: K’s Living Landscapes
 
-- [潮痕回聲濕地・實錄與安裝指南](https://mkhsu2002.github.io/neobabylon-living-worlds-downloads/)
-- [Echo Wetlands · Film and guide](https://mkhsu2002.github.io/neobabylon-living-worlds-downloads/en.html)
+- [潮痕回聲濕地・實錄與安裝指南](https://k-hunting-log.icareu.tw/landscapes/)
+- [Echo Wetlands · Film and guide](https://k-hunting-log.icareu.tw/en/landscapes/)
 - [Windows x64 · EXE](https://github.com/mkhsu2002/neobabylon-living-worlds-downloads/releases/download/v0.70/NEO-BABYLON-ZERO-Ks-Living-Landscapes-Setup.exe)
 
 尚未簽章。請先核對檔案。Unsigned installer. Check SHA-256 before running.
