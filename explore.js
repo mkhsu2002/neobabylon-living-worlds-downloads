@@ -27,3 +27,12 @@ for (const chapter of document.querySelectorAll('.wildlife a')) {
     film.play().catch(() => film.focus())
   })
 }
+
+const story = document.querySelector('#story')
+if (story && story.showModal) {
+  document.querySelector('.storyOpen').addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+    event.preventDefault()
+    story.showModal()
+  })
+}

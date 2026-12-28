@@ -155,3 +155,12 @@ footer{min-height:100px}
 .sky label{flex:1;padding:7px 0;text-align:center;font-size:.92rem;white-space:nowrap}
 @media(max-width:850px){.skies{grid-template-columns:minmax(0,1fr);gap:32px}}
 @media(max-width:390px){.sky label{font-size:.79rem}}
+
+.storyOpen,#story a{color:#ffe2a4;text-decoration:underline;text-underline-offset:.32em}
+.storyOpen{display:inline-block;font-size:.95rem;padding:.35rem 0 .7rem}
+#story{margin:auto;width:min(92vw,36rem);max-height:88dvh;overflow:auto;background:#0c2333;color:#eaf3f6;border:1px solid #527381;border-radius:1rem;padding:clamp(1.35rem,4vw,2.6rem);line-height:1.85}
+#story::backdrop{background:#03111ed9}
+#story form{float:right}
+#story button{width:44px;height:44px;font-size:1.6rem;border-radius:50%;color:inherit;background:#213f50;cursor:pointer}
+#story h2{font-size:clamp(1.45rem,4vw,2rem);line-height:1.3;margin:1em 0 .65em}
+#story p{margin-bottom:1em}

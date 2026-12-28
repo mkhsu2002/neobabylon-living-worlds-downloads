@@ -40,6 +40,7 @@
 <picture><source media="(max-width:760px)" srcset="assets/moon-mobile.webp"><img fetchpriority="high" src="assets/moon.webp" width="1920" height="1080" alt="月光照亮雪岸與遠方穹頂，湖面映著一條銀光。"></picture>
 <div class="wrap"><div class="intro">
 <p class="over">風景 01　⁄　潮痕回聲濕地</p>
+<a class="storyOpen" href="https://k-hunting-log.icareu.tw/about/">認識 K 與這片濕地 ↗</a>
 <h1 aria-label="新巴比倫 ZERO｜K 的動態風景桌面"><span>新巴比倫 ZERO｜</span>K 的動態風景桌面</h1>
 <p class="lead">工作時，濕地在視窗後靜靜流轉。<br>回到桌面，看看湖邊又有誰來了。</p>
 <div class="actions"><a class="cta" href="https://github.com/mkhsu2002/neobabylon-living-worlds-downloads/releases/download/v0.66/NEO-BABYLON-ZERO-Ks-Living-Landscapes-Setup.exe">免費下載 Windows 版<span aria-hidden="true">↓</span></a><a class="play" href="#film">看 90 秒實錄</a></div>
@@ -53,7 +54,7 @@
 <div class="screening"><figure>
 <video id="player" controls playsinline preload="none" width="1920" height="1080" aria-label="潮痕回聲濕地無聲實錄" aria-describedby="synopsis" poster="assets/voyage.webp" src="assets/landscape-tour.mp4"><a href="assets/landscape-tour.mp4">看 90 秒實錄</a></video>
 <figcaption id="synopsis"><span>01:30　/　1080p　/　無聲</span>
-引擎實錄剪輯，部分鏡位和相遇經過安排。桌面版可聽見風雨、水聲和生物的呼喚。</figcaption></figure>
+精選遊覽路線，帶你近看五種生物。桌面版可聽見風雨、水聲和生物的呼喚。</figcaption></figure>
 <div class="field"><h3 class="guidehead">點選圖鑑，跳到出場片段</h3>
 <ul class="wildlife">
 <li><a href="#player" data-at="7"><img loading="lazy" width="280" height="280" src="assets/heron.webp" alt=""><span>鏡羽潮鷺</span><small>00:07</small></a></li>
@@ -92,12 +93,12 @@
 <div class="panorama"><img loading="lazy" src="assets/dawn.webp" width="1920" height="1080" alt=""><p>按下 Win + D，回到湖邊。</p><a href="#download">取得免費領域　↓</a></div>
 <section id="download" class="wrap chapter pair">
 <div><p class="over">03　/　WINDOWS x64</p><h2>把濕地帶回桌面。</h2>
-<p>安裝後約 284 MiB。建議下載前預留 1 GB，包含安裝檔與操作餘裕。安裝器顯示的 4 GB 是舊建議值。需要 OpenGL 3.3 與 .NET Framework 4.8。已在 Windows 11 單螢幕 4K 實測。畫面維持 16:9，超寬螢幕會留邊。多螢幕及休眠喚醒尚未實測。</p>
+<p>適用於 Windows 11 x64，需 OpenGL 3.3 與 .NET Framework 4.8。安裝後約 284 MiB，建議預留 1 GB。建議使用單一 16:9 螢幕，超寬螢幕兩側會留邊。</p>
 <a class="cta" href="https://github.com/mkhsu2002/neobabylon-living-worlds-downloads/releases/download/v0.66/NEO-BABYLON-ZERO-Ks-Living-Landscapes-Setup.exe">免費下載 Windows 版<span aria-hidden="true">↓</span></a>
 <p class="meta">Echo Wetlands　·　EXE　·　191.2 MiB</p></div>
 <div class="verify"><h3>下載與安全</h3>
 <p>安裝檔尚未數位簽章，Windows 可能顯示警告。請確認下載來源，若有疑慮請勿執行。</p>
-<details><summary>如何核對下載檔？（SHA-256）</summary><p>校驗碼用來確認下載檔與發布檔完全相同，無法證明發行者身分。若結果不同，請勿執行。本次 Defender 掃描未偵測到威脅。請在下載資料夾開啟 PowerShell 並執行</p>
+<details><summary>如何核對下載檔？（SHA-256）</summary><p>校驗碼用來確認下載檔與發布檔完全相同，無法證明發行者身分。若結果不同，請勿執行。請在下載資料夾開啟 PowerShell 並執行</p>
 <code>Get-FileHash -Algorithm SHA256 .&#92;NEO-BABYLON-ZERO-Ks-Living-Landscapes-Setup.exe</code>
 <p>SHA-256</p><code>8e06ae54d0f944d35b5735f9cdb064af94dabce61b5a2630f2ea975477c26f0f</code></details></div>
 </section>
@@ -116,4 +117,11 @@
 </div></section>
 </main>
 <footer class="wrap"><a href="https://k-hunting-log.icareu.tw/">探索 K 的狩獵日誌 ↗</a><a href="#top">回到頂端 ↑</a></footer>
+<dialog id="story" aria-labelledby="storyTitle">
+<form method="dialog"><button autofocus aria-label="關閉">×</button></form>
+<p class="over">NEO BABYLON ZERO</p>
+<h2 id="storyTitle">穹頂之外，西元 5488 年</h2>
+<p>《新巴比倫 ZERO》的世界裡，核浩劫與戰爭改變了地球。多數人住進穹頂與高牆之內，荒野裡的生命卻演化出全新的模樣。</p><p>年輕獵人 K（鄭可爽）和生態研究者方辰星乘小艇進入潮痕回聲濕地。方追尋生物的訊號，K 留意水路與退路。從蘆葦間的角鹿到浮出湖面的冠鯨，這是你跟著他們探索的第一個領域。</p>
+<a href="https://k-hunting-log.icareu.tw/about/" target="_blank" rel="noopener">走進《K 的狩獵日誌》 ↗</a>
+</dialog>
 </body></html>
