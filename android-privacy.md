@@ -1,7 +1,9 @@
 # 隱私權政策 · Privacy Policy
 
 **新巴比倫 ZERO｜K 的動態風景桌面**  
-NeoBabylon Landscapes for Android · `tw.icareu.landscapes`  
+NeoBabylon Landscapes for Android   
+Google Play · `landscape.neobabylon.app`  
+官網下載 Website APK · `tw.icareu.landscapes`  
 FlyPig/HorizonCA · 2026-12-30 · mksaid2025@gmail.com
 
 ## 繁體中文
